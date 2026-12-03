@@ -1,0 +1,10 @@
+{
+  "name": "Yanki Producer Manager",
+  "short_name": "Yanki Manager",
+  "description": "Gestión musical, ventas y finanzas para productores.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F5F7FA",
+  "theme_color": "#142B4A",
+  "icons": []
+}
